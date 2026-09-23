@@ -1,0 +1,11 @@
+services:
+  nextcloud-decoy:
+    build: .
+    image: landing-mock-nextcloud
+    ports:
+      - "8080:8080"
+    environment:
+      - PORT=8080
+    # Tight limits — this only serves a static login page on a small node.
+    mem_limit: 128m
+    restart: unless-stopped

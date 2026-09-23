@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en" data-server-version="33.0.4">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0">
+	<meta name="theme-color" content="#00679e">
+	<meta name="robots" content="noindex, nofollow">
+	<title>Login – Nextcloud</title>
+	<link rel="icon" href="/img/favicon.ico">
+	<link rel="mask-icon" href="/img/favicon-mask.svg" color="#00679e">
+	<link rel="apple-touch-icon" href="/img/icon.png">
+	<link rel="stylesheet" href="/css/server.css">
+	<link rel="stylesheet" href="/css/guest.css">
+	<link rel="stylesheet" href="/css/theming-default.css">
+	<link rel="stylesheet" href="/css/theme-default.css">
+	<link rel="stylesheet" href="/css/app.css">
+</head>
+<body id="body-login" data-themes="">
+	<noscript>
+		<div id="nojavascript">
+			<div>This application requires JavaScript for correct operation. Please enable JavaScript and reload the page.</div>
+		</div>
+	</noscript>
+
+	<div class="wrapper">
+		<div class="v-align">
+			<header>
+				<div id="header" class="header-guest">
+					<div class="logo"></div>
+				</div>
+			</header>
+			<div class="guest-content">
+				<h1 class="hidden-visually">Nextcloud</h1>
+				<div>
+					<div id="login">
+						<div class="guest-box login-box">
+							<form method="post" name="login" autocomplete="off" class="login-form" novalidate>
+								<fieldset class="login-form__fieldset">
+									<div class="notecard notecard--error login-error" role="alert" hidden>
+										<p>Wrong login or password.</p>
+									</div>
+
+									<p class="grouptop">
+										<input type="text" name="user" id="user" autocapitalize="none" autocorrect="off"
+											spellcheck="false" placeholder="Account name or email" aria-label="Account name or email" required>
+									</p>
+									<p class="groupbottom">
+										<input type="password" name="password" id="password" autocomplete="current-password"
+											placeholder="Password" aria-label="Password" required>
+										<button type="button" class="toggle-password" aria-label="Toggle password visibility" title="Show password" tabindex="-1">👁</button>
+									</p>
+
+									<div id="submit-wrapper">
+										<input type="submit" id="submit-form" class="login primary" value="Log in" title="Log in" aria-label="Log in">
+										<div class="submit-icon icon-confirm-white" aria-hidden="true"></div>
+										<div class="icon-loading-small submit-spinner" aria-hidden="true" hidden></div>
+									</div>
+
+									<div class="login-form__remember">
+										<input type="checkbox" name="remember_login" id="remember_login" class="checkbox checkbox--white" value="1">
+										<label for="remember_login">Stay logged in</label>
+									</div>
+								</fieldset>
+							</form>
+
+							<a href="/lostpassword" class="login-reset text-left">Forgot password?</a>
+
+							<div class="login-alternatives">
+								<button type="button" id="login-passkey" class="button login-passkey">Log in with a device</button>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<footer class="guest-box">
+		<p class="info">
+			<a href="https://nextcloud.com" target="_blank" rel="noreferrer noopener" class="entity-name">Nextcloud</a> – a safe home for all your data
+		</p>
+	</footer>
+
+	<script src="/js/app.js" defer></script>
+</body>
+</html>

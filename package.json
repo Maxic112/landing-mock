@@ -1,0 +1,13 @@
+{
+  "name": "landing-mock-nextcloud",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Nextcloud-looking decoy page for VPN nodes (static camouflage front, no real auth).",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.js"
+  }
+}
